@@ -1,1 +1,1 @@
-Welcome to the Champlain-Capstone wiki!
+Welcome to Richard T Swierk Capstone wiki!
