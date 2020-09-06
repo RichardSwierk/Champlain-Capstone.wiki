@@ -1,1 +1,4 @@
-Welcome to Richard T Swierk Capstone wiki!
+# Richard T Swierk Capstone wiki
+ 
+### Capstone Topic Ideas
+ 
