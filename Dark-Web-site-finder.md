@@ -1,0 +1,8 @@
+# The Topic
+This capstone will be a program that will find dark web sites and store there urls. The second feature of this program will be able to check the urls in the list and remove any urls that no longer exist. The third feature will allow the user to search for strings in all of the website in the list and have urls with that string in them given to the user.
+
+# Overview
+The dark web is full of sites that are not listed anywhere. This makes the dark web a more secure place, because only the people that you want to have access to your site will know about its existences. There are a lot of companies that claim that they will search the dark web for your information. These companies are only searching a select few sites that are known for your information. If there was a program that could find site on the dark web then these companies would be able have more accurate findings.
+
+# Description
+I plan on writing a program that will do three main things. First it will search the dark web for urls that can be connected to and have content on them. It will then create a list of urls of the websites that it has found. The second thing that the program will do is to be able to check if the urls in the list are still working urls and will remove the ones that no longer work. The third thing will be a search feature for the urls that the program has collected. The user will be able to enter a string and get back a list of websites that have that string in them
