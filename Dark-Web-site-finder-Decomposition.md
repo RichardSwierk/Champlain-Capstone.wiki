@@ -1,2 +1,2 @@
 ![](https://github.com/RichardSwierk/Champlain-Capstone/blob/master/c5cd1fe0f60711ea87319f667d18fa71.map.png)
-This was created with MindMup for Google Drive and full map can be found at: MindMap for [Dark Web site finder](https://app.mindmup.com/map/_free/2020/09/a37291a0f60711ea833c155b9ffacc02)
+This was created with MindMup for Google Drive and full map can be found at: MindMap for [Dark Web site finder](https://atlas.mindmup.com/richardswierk/dark_web_site_finder/index.html)
