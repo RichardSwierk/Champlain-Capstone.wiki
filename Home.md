@@ -1,5 +1,5 @@
 # Richard T Swierk Capstone wiki
  
-### Capstone Topic Ideas
+### Capstone Topic Idea
 
 [Dark Web site finder](wiki/Dark-Web-site-finder)
