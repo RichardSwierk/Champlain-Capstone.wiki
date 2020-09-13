@@ -2,4 +2,4 @@
  
 ### Capstone Topic Ideas
 
-     [Dark Web site finder](wiki/Dark-Web-site-finder)
+[Dark Web site finder](wiki/Dark-Web-site-finder)
