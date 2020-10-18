@@ -8,4 +8,8 @@ This project will be using a raspberry pi zero w to get data from a fuel injecte
 * Current Speed
 * Current Gear
 
-### 
+### Other data
+* Engine temperature
+* Exhaust temperature
+* ?Oil temperature? (Not sure about this one)
+* ?GPS? (Not sure about this one)
