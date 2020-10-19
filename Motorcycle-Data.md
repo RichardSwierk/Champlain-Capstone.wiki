@@ -1,4 +1,4 @@
-## Description
+# Description
 This project will be using a raspberry pi zero w to get data from a fuel injected motorcycle. The motorcycle I will be using is a 2008 suzuki boulevard m50. The main data will be pulled from the Dynojet power commander V that is installed on the motorcycle. A Dynojet power commander V is an electronic fuel tuner, controls the air/fuel ratio, for fuel injected motorcycles. The rest of the data will be taken from modules attached to the raspberry pi.
 
 ### Dynojet Power Commander V data
@@ -14,5 +14,7 @@ This project will be using a raspberry pi zero w to get data from a fuel injecte
 * ?Oil temperature? (Not sure about this one)
 * ?GPS? (Not sure about this one)
 
-### Projects
+***
+
+# Projects
 Project 1 : [Materials needed](https://github.com/RichardSwierk/Champlain-Capstone/projects/2)
