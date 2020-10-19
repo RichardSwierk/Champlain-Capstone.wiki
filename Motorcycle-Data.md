@@ -15,4 +15,4 @@ This project will be using a raspberry pi zero w to get data from a fuel injecte
 * ?GPS? (Not sure about this one)
 
 ### Projects
-Project 1 : Materials needed
+Project 1 : [Materials needed](projects/2)
