@@ -13,3 +13,7 @@ This project will be using a raspberry pi zero w to get data from a fuel injecte
 * Exhaust temperature
 * ?Oil temperature? (Not sure about this one)
 * ?GPS? (Not sure about this one)
+
+# Design Projects
+
+### Design Project 1 : [Materials needed][wiki/Design-Project-1]
