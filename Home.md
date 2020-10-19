@@ -11,7 +11,3 @@
 ### Motorcycle Data
 
 #### [Pulling data from a fuel injected motorcycle](wiki/Motorcycle-Data)
-
-## Design Projects For Motorcycle Data
-
-#### [Design Project 1](wiki/Design-Project-1) 
