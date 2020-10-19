@@ -4,4 +4,4 @@
 
 ## Design Project 1 Documentation
 [Documentation](Design-Project-1-Documentation)
-[Project Board]()
+[Project Board](https://github.com/RichardSwierk/Champlain-Capstone/projects/2)
