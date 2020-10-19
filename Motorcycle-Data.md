@@ -15,4 +15,4 @@ This project will be using a raspberry pi zero w to get data from a fuel injecte
 * ?GPS? (Not sure about this one)
 
 ### Projects
-Project 1 : [Materials needed](https://github.com/RichardSwierk/Champlain-Capstone/projects)
+Project 1 : [Materials needed](https://github.com/RichardSwierk/Champlain-Capstone/projects/2)
