@@ -16,4 +16,4 @@ This project will be using a raspberry pi zero w to get data from a fuel injecte
 
 # Design Projects
 
-### Design Project 1 : [Materials needed][wiki/Design-Project-1]
+* Design Project 1 : [Materials needed](wiki/Design-Project-1)
