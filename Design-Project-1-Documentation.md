@@ -1,3 +1,7 @@
+## Diagram showing how some of the hardware will be connected
+
+![](https://github.com/RichardSwierk/Champlain-Capstone/blob/master/capstoneWireDiagram.PNG)
+
 ## Hardware needed
 * Raspberry pi zero W
   The raspberry pi zero W will be used because of its size and processing power. The zero W also already comes with both Bluetooth and WiFi built into it.
