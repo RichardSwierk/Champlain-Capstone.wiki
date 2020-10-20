@@ -8,3 +8,4 @@ Project 1 outlines all of the materials that will be needed in order to run this
 
 * [Documentation](Design-Project-1-Documentation)
 * [Project Board](https://github.com/RichardSwierk/Champlain-Capstone/projects/2)
+* [Demonstration/Presentation]
