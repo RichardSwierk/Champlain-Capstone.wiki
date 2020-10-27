@@ -16,3 +16,20 @@
    ![](https://github.com/RichardSwierk/Champlain-Capstone/blob/master/design%202/downloads2.PNG)
 
 7. In the right column double click on the file named imager_1.4
+
+   ![](https://github.com/RichardSwierk/Champlain-Capstone/blob/master/design%202/downloads.PNG)
+
+8. A User Account Control pop up will appear. Click Yes on this pop up
+
+   ![](https://github.com/RichardSwierk/Champlain-Capstone/blob/master/design%202/userAccountControl.jpg)
+
+9. Raspberry Pi Imager Setup will then open
+
+   ![](https://github.com/RichardSwierk/Champlain-Capstone/blob/master/design%202/PiImager1.PNG)
+
+10. Click on the Install button and then wait
+11. When Raspberry Pi Imager is finished installing you will see the following
+
+   ![](https://github.com/RichardSwierk/Champlain-Capstone/blob/master/design%202/PiImager2.PNG)
+
+12. Click on the button that says Finish
