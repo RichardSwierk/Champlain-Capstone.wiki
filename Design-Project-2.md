@@ -8,5 +8,5 @@ Project 2 gives instructions on how to setup the raspberry pi zero w
 ## Design Project 2 Documentation
 
 * [Documentation](Design-Project-2-Documentation)
-* [Project Board](https://github.com/RichardSwierk/Champlain-Capstone/projects/3)
+* [Project Board](https://github.com/RichardSwierk/Champlain-Capstone/projects/4)
 * [Demonstration/Presentation]()
