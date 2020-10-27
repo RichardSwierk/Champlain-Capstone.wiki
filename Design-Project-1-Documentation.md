@@ -7,7 +7,7 @@
   The raspberry pi zero W will be used because of its size and processing power. The zero W also already comes with both Bluetooth and WiFi built into it.
 * Waterproof/weatherproof enclosure
   A weatherproof enclosure is needed because I want this to be able to stay on the bike while riding and it needs to be able with stand the conditions being ridden in
-* Micro sd card 16gb or bigger
+* Micro sd card 8gb or bigger
   This micro sd will hold the operating system used on the raspberry pi zero W and all of the software that will make this project work
 * Motorcycle usb charger
   This connects to the 12v motorcycle battery and converts it to a female usb plug that will be used to power the raspberry pi zero w
