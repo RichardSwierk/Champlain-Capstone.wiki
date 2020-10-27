@@ -77,4 +77,10 @@
 1. Take the micro sd card and insert it into the micro sd card slot on the raspberry pi
 2. Install the usb hub onto the raspberry pi zero w by screwing it in on all four corners
 3. Take your micro usb cable to usb female cable and plug the micro usb male connector into the micro usb female connector on the raspberry pi zero w that says PWR IN above it
-4. 
+4. Plug your usb wall charger into an outlet
+5. Plug the usb male connector on the micro usb to usb male cable into the female usb connector on the usb wall charger
+6. Get your mini hdmi to hdmi cable and monitor/tv
+7. Connect the hdmi male connector into the hdmi female connector on the monitor/tv
+8. Connect the mini hdmi male connector into the mini hdmi female connector on the raspberry pi zero w
+9. Power on the monitor/tv
+10. Get your usb keyboard and connect its usb male connector into a usb female connector on the usb hub connected to the raspberry pi zero w
