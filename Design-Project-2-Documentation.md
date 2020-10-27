@@ -49,3 +49,20 @@
 17. Then select Raspberry Pi OS Lite (32-bit)
 
     ![](https://github.com/RichardSwierk/Champlain-Capstone/blob/master/design%202/os2.PNG)
+
+18. Click on the button that says CHOOSE SD CARD
+
+    ![](https://github.com/RichardSwierk/Champlain-Capstone/blob/master/design%202/piImager.PNG)
+
+19. Select your sd card from the list
+
+    ![](https://github.com/RichardSwierk/Champlain-Capstone/blob/master/design%202/pickSD.PNG)
+
+20. Click on the button that says WRITE
+
+    ![](https://github.com/RichardSwierk/Champlain-Capstone/blob/master/design%202/write.PNG)
+
+21. A Warning pop up will appear. Click the button that says YES
+
+    ![](https://github.com/RichardSwierk/Champlain-Capstone/blob/master/design%202/deletedata.PNG)
+
