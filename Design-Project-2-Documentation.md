@@ -4,6 +4,9 @@
 3. Plug the male USB type A end of the micro sd card reader/writer into the female USB type A port in your computer
 4. On your computer go to the following url: https://downloads.raspberrypi.org/imager/imager_1.4.exe
 5. When a pop up box appears click on the Save File button
+
 ![](https://github.com/RichardSwierk/Champlain-Capstone/blob/master/design%202/saveFileImager.PNG)
+
 6. Open File Explorer and in the left column under This PC click on Downloads
+
 7. In the right column double click on the file named imager_1.4
