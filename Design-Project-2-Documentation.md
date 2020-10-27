@@ -5,8 +5,14 @@
 4. On your computer go to the following url: https://downloads.raspberrypi.org/imager/imager_1.4.exe
 5. When a pop up box appears click on the Save File button
 
-![](https://github.com/RichardSwierk/Champlain-Capstone/blob/master/design%202/saveFileImager.PNG)
+   ![](https://github.com/RichardSwierk/Champlain-Capstone/blob/master/design%202/saveFileImager.PNG)
 
-6. Open File Explorer and in the left column under This PC click on Downloads
+6. Open File Explorer 
+
+   ![](https://github.com/RichardSwierk/Champlain-Capstone/blob/master/design%202/fileExplorer.PNG)
+
+7. In File Explorer in the left column under This PC click on Downloads
+
+   ![](https://github.com/RichardSwierk/Champlain-Capstone/blob/master/design%202/downloads2.PNG)
 
 7. In the right column double click on the file named imager_1.4
