@@ -72,3 +72,9 @@
 
 23. Click the button that says CONTINUE
 24. Click on the X in the top right corner of Raspberry Pi Imager
+
+## Setup OS on Raspberry pi
+1. Take the micro sd card and insert it into the micro sd card slot on the raspberry pi
+2. Install the usb hub onto the raspberry pi zero w by screwing it in on all four corners
+3. Take your micro usb cable to usb female cable and plug the micro usb male connector into the micro usb female connector on the raspberry pi zero w that says PWR IN above it
+4. 
