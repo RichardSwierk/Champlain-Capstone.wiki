@@ -33,3 +33,19 @@
    ![](https://github.com/RichardSwierk/Champlain-Capstone/blob/master/design%202/PiImager2.PNG)
 
 12. Click on the button that says Finish
+13. On the bottom of your screen you will see the following icon
+
+    ![](https://github.com/RichardSwierk/Champlain-Capstone/blob/master/design%202/piImagerIcon.PNG)
+
+14. Click on the icon to open Raspberry Pi Imager
+15. Next Click on the button that says CHOOSE OS 
+
+    ![](https://github.com/RichardSwierk/Champlain-Capstone/blob/master/design%202/piImager.PNG)
+
+16. Select the second option, Raspberry Pi OS (other)
+
+    ![](https://github.com/RichardSwierk/Champlain-Capstone/blob/master/design%202/os1.PNG)
+
+17. Then select Raspberry Pi OS Lite (32-bit)
+
+    ![](https://github.com/RichardSwierk/Champlain-Capstone/blob/master/design%202/os2.PNG)
