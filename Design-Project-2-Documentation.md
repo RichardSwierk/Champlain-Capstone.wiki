@@ -66,3 +66,9 @@
 
     ![](https://github.com/RichardSwierk/Champlain-Capstone/blob/master/design%202/deletedata.PNG)
 
+22. When the OS is successfully written to your sd card you will see the following
+
+    ![](https://github.com/RichardSwierk/Champlain-Capstone/blob/master/design%202/done.PNG)
+
+23. Click the button that says CONTINUE
+24. Click on the X in the top right corner of Raspberry Pi Imager
