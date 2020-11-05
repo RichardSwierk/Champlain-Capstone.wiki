@@ -15,4 +15,4 @@ Project 2 gives instructions on how to setup the raspberry pi
 
 * [Documentation](Design-Project-2-Documentation)
 * [Project Board](https://github.com/RichardSwierk/Champlain-Capstone/projects/4)
-* [Demonstration/Presentation]()
+* [Demonstration/Presentation](https://drive.google.com/file/d/11fMTJdDSz-HBpxAXOmRiQjYZsJWjHboi/view?usp=sharing)
