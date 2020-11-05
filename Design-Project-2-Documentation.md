@@ -87,6 +87,9 @@
 11. Enter the default credentials for raspbian OS (username: pi, Password: raspberry)
 
 #### Create new user
-1. To create a new user type in the following command change 'username' to the username you want to use
-     `sudo useradd username`
+1. To create a new user type in the following command change 'username' to the username you want to use            
+   `sudo useradd username`
+   
+   ![](https://github.com/RichardSwierk/Champlain-Capstone/blob/master/design%202/adduser1.PNG)
+
 2. 
