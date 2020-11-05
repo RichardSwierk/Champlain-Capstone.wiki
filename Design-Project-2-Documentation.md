@@ -76,10 +76,13 @@
 ## Setup OS on Raspberry pi
 1. Take the micro sd card and insert it into the micro sd card slot on the raspberry pi
 2. Take your micro usb cable to usb female cable and plug the micro usb male connector into the micro usb female connector on the raspberry pi that says PWR IN above it
-4. Plug your usb wall charger into an outlet
-5. Plug the usb male connector on the micro usb to usb male cable into the female usb connector on the usb wall charger
-6. Get your hdmi male to hdmi female cable and monitor/tv
-7. Connect the hdmi male connector into the hdmi female connector on the monitor/tv
-8. Connect the hdmi male connector into the hdmi female connector on the raspberry pi
-9. Power on the monitor/tv
-10. Get your usb keyboard and connect its usb male connector into a usb female connector on the usb female connector to the raspberry pi
+3. Plug your usb wall charger into an outlet
+4. Plug the usb male connector on the micro usb to usb male cable into the female usb connector on the usb wall charger
+5. Get your hdmi male to hdmi female cable and monitor/tv
+6. Connect the hdmi male connector into the hdmi female connector on the monitor/tv
+7. Connect the hdmi male connector into the hdmi female connector on the raspberry pi
+8. Power on the monitor/tv
+9. Get your usb keyboard and connect its usb male connector into a usb female connector on the raspberry pi
+10. Wait until you see a login prompt on the monitor
+11. Enter the default credentials for raspbian OS (username: pi, Password: raspberry)
+12. 
