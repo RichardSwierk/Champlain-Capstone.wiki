@@ -11,8 +11,6 @@ This project will be using a raspberry pi 3 to get data from a fuel injected mot
 ### Other data
 * Engine temperature
 * Exhaust temperature
-* ?Oil temperature? (Not sure about this one)
-* ?GPS? (Not sure about this one)
 
 # Design Projects
 
