@@ -1,5 +1,5 @@
 ## Deliverable Statement
-Project 2 gives instructions on how to setup the raspberry pi zero w
+Project 2 gives instructions on how to setup the raspberry pi
 
 ## Objectives
 * Install operating system on micro sd card
