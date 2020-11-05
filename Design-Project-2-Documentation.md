@@ -92,4 +92,11 @@
    
    ![](https://github.com/RichardSwierk/Champlain-Capstone/blob/master/design%202/adduser1.PNG)
 
-2. 
+2. Next enter the password that you want to use with the new user
+3. You will then be prompted to enter the password again
+4. Next you will be asked for Full Name, Room Number, Work Phone, Home Phone, Other. Press Enter on each one of these to enter nothing
+
+   ![](https://github.com/RichardSwierk/Champlain-Capstone/blob/master/design%202/adduser2.PNG)
+
+5. Then you will be asked if the information is correct. Enter Y and then press Enter
+
