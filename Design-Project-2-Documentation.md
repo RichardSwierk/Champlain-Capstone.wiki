@@ -85,4 +85,6 @@
 9. Get your usb keyboard and connect its usb male connector into a usb female connector on the raspberry pi
 10. Wait until you see a login prompt on the monitor
 11. Enter the default credentials for raspbian OS (username: pi, Password: raspberry)
-12. 
+
+#### Create new user
+1. 
