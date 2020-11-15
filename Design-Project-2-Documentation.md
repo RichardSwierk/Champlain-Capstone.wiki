@@ -177,3 +177,29 @@
    ![](https://github.com/RichardSwierk/Champlain-Capstone/blob/master/design%202/ssh3.PNG)
 
 8. You have successfully enabled ssh on the raspberry pi
+
+## Install software
+
+usbmon = tool used to get data being sent over usb              
+python = the language the code for this project will be written in                                   
+pip = used to install python packages
+usbmon-tools = python package to make interfacing with usbmon easier
+
+#### usbmon
+1. Use the following command to load usbmon:
+   `sudo modprobe usbmon`
+2. mount debugfs to /sys/kernel/debug:
+   `sudo mount -t debugfs none_debugs /sys/kernel/debug`
+
+#### python
+1.Install python with the following command:
+   `sudo apt-get install python -y`
+
+#### pip
+1. Install pip with the following command:
+   `sudo apt-get install python3-pip python-pip -y`
+
+#### usbmon-tools
+1. Install usbmon-tools python package with the following command:
+   `sudo python3 -m pip install usbmon-tools`
+
