@@ -4,6 +4,7 @@ Project 2 gives instructions on how to setup the raspberry pi
 ## Objectives
 * Install operating system on micro sd card
 * Configuring operating system on the raspberry pi
+* Install needed software on raspberry pi (more software might be added at later date)
 
 ## Issues
 * Started to do some of the hardware for mounting a screen on my motorcycle and realized how much work I was doing and how unreasonable it would be for me to do a step by step guide on how to duplicate what I was doing.
