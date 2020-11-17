@@ -182,8 +182,8 @@
 
 usbmon = tool used to get data being sent over usb              
 python = the language the code for this project will be written in                                   
-pip = used to install python packages
-usbmon-tools = python package to make interfacing with usbmon easier
+pip = used to install python packages                  
+usbmon-tools = python package to make interfacing with usbmon easier         
 
 #### usbmon
 1. Use the following command to load usbmon:
