@@ -1,3 +1,4 @@
 1. If the Raspberry Pi will be able to operate correctly outside when it is cold in Vermont
 2. If the motorcycle will be able to operate correctly outside when it is cold in Vermont
-3. 
+3. For sprint 3 I will have to be able to ride my motorcycle to collect data for the table, if I decide to log information for a period of time every time the gear is change. My ability to ride the motorcycle will depend on temperature and weather. Temperature has to be above 40F, the roads have to be dry and it can not be raining or snowing. 
+4. In order for the raspberry pi to get enough power from the bike to be able to run on the motorcycle will have to be running which will consume gas and be loud. (So people who live on the first floor or Boardman will not like me, because my bike is going to be stored underneath Boardman Hall)
