@@ -9,10 +9,10 @@ This project will be using a raspberry pi 3 to get data from a fuel injected mot
 * Current Gear
 
 ## Abstract, Problem, and Purpose
-* [Link](Abstract, Problem, and Purpose)
+* [Link](Abstract,-Problem,-and-Purpose)
 
 ## Background and History
-*[Link](Background and History)
+* [Link](Background-and-History)
 
 ## Design Projects
 
