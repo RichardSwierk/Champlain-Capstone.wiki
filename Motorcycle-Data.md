@@ -8,7 +8,11 @@ This project will be using a raspberry pi 3 to get data from a fuel injected mot
 * Current Speed
 * Current Gear
 
-# 
+# Abstract, Problem, and Purpose
+
+
+# Background and History
+
 
 # Design Projects
 
