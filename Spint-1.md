@@ -7,3 +7,4 @@ During this sprint I will try to get data from the Dynojet power commander. In o
 * Write program that will send alive command and then save data receive from power commander
 
 ## Tasks
+[Project](https://github.com/RichardSwierk/Champlain-Capstone/projects/7)
