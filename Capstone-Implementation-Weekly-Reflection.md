@@ -6,3 +6,5 @@
 * The code for the PCV android app has to many dependencies, so I am trying to make my own code
 * Issue that I can not really continuously test my code. I have to try an write all of the code without testing it
 * Usually when I code I would write a piece of the code test it to make sure it work then wire the next and test it, but with this project my motorcycle is about a 5 minute walk away from me so I can not do that
+* Spent about 3 hours trying to get the project I found that interfaces with the PCV to work and it needed dependencies that no longer existed
+* Spent about 2.5 hours on coding and trying to find ways to send command to the PCV, still have not found a good way to send command to the PCV
