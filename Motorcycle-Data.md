@@ -21,4 +21,4 @@ This project will be using a raspberry pi 3 to get data from a fuel injected mot
 
 ## Sprints
 
-* [Sprint 1](Sprint1)
+* [Sprint 1](Sprint-1)
