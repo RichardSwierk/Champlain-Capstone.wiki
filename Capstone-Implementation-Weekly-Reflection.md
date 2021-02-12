@@ -8,3 +8,6 @@
 * Usually when I code I would write a piece of the code test it to make sure it work then wire the next and test it, but with this project my motorcycle is about a 5 minute walk away from me so I can not do that
 * Spent about 3 hours trying to get the project I found that interfaces with the PCV to work and it needed dependencies that no longer existed
 * Spent about 2.5 hours on coding and trying to find ways to send command to the PCV, still have not found a good way to send command to the PCV
+
+## Week of 2/8/2021
+* 
