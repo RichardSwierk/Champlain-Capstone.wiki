@@ -14,7 +14,7 @@ This project will be using a raspberry pi 3 to get data from a fuel injected mot
 ## Background and History
 * [Link](Background-and-History)
 
-## Capstone Implementation Weekly Reflection
+## Capstone Implementation Weekly Reflection                              
 * [Link](https://github.com/RichardSwierk/Champlain-Capstone/wiki/Capstone-Implementation-Weekly-Reflection)
 
 ## Design Projects
