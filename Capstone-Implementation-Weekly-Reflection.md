@@ -11,4 +11,6 @@
 
 ## Week of 2/8/2021
 * Started to try and find the commands, in the android app code, that are sent to the PCV to get information from it 2 hours
-* Wrote more code for the program to pull data from the PCV 1.5 hours 
+* Wrote more code for the program to pull data from the PCV 1.5 hours
+* An issue was trying to find the information that I wanted in the code of the android app
+* Trying to find programs on linux that I can use to send commands to the PCV
