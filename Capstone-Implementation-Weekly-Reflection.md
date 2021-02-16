@@ -10,4 +10,5 @@
 * Spent about 2.5 hours on coding and trying to find ways to send command to the PCV, still have not found a good way to send command to the PCV
 
 ## Week of 2/8/2021
-* 
+* Started to try and find the commands, in the android app code, that are sent to the PCV to get information from it 2 hours
+* Wrote more code for the program to pull data from the PCV 1.5 hours 
