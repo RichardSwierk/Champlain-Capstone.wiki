@@ -14,3 +14,10 @@
 * Wrote more code for the program to pull data from the PCV 1.5 hours
 * An issue was trying to find the information that I wanted in the code of the android app
 * Trying to find programs on linux that I can use to send commands to the PCV
+
+## Week of 2/15/2021
+* Wrote code to get data from the PCV - 7 hours
+* Found a python package that can be used to send packet to HID device
+* Started to look at java code made by someone else to pull data from the PCV
+* Started to write code to create packet to send to PCV based off other code I found
+* Will need at least another week to be able to finish code
