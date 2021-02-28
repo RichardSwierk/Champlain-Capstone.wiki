@@ -21,3 +21,9 @@
 * Started to look at java code made by someone else to pull data from the PCV
 * Started to write code to create packet to send to PCV based off other code I found
 * Will need at least another week to be able to finish code
+
+## Week of 2/22/2021
+* Decided to write the code in java
+* Started to write the coed using the code from the android app and from another project I found
+* Ran into some issues with the java code I was referencing being outdated and had to find newer ways
+* Spent a total of 5 hours on the code this week, will hopefully finish it by next week
