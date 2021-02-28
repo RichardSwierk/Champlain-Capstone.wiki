@@ -25,3 +25,4 @@ This project will be using a raspberry pi 3 to get data from a fuel injected mot
 ## Sprints
 
 * [Sprint 1](https://github.com/RichardSwierk/Champlain-Capstone/wiki/Spint-1)
+* [Sprint 2](https://github.com/RichardSwierk/Champlain-Capstone/wiki/Spint-2)
