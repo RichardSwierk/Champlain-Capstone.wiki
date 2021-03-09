@@ -27,3 +27,19 @@
 * Started to write the coed using the code from the android app and from another project I found
 * Ran into some issues with the java code I was referencing being outdated and had to find newer ways
 * Spent a total of 5 hours on the code this week, will hopefully finish it by next week
+
+## Week of 3/1/2021
+* Very close to finishing the code
+* Code works for sending the packet
+* Code works for creating the packet to receive valves from the PCV (rpm, throttle position, gear, etc)
+* Code for creating the packet is in java and uses code from https://github.com/pisarenko-net/pcv-streamer
+* Tried to edit the code from https://github.com/pisarenko-net/pcv-streamer to work but I can not get usb4java to work
+* Code to send command to the PCV is written in python with the hid module
+* Wrote a C program that will send a constant stream of random 64 byte packets and put it on a teensy lc arduino board
+* Teensy lc arduino plugged into raspberry pi, so that I cant a continual stream of 64 byte packets for testing so that I do not have to do all testing with the bike (Teensy LC arduino is seen as a HID device)
+* I still need to finish the code for receiving packets from the PCV
+* Code for creating packet and sending the packet put together in one program
+* Need to code in multi threading, so that I can send the packet and at the same time receive packets
+* Then need to write a program to parse the packets received for the ID that is in the send packet to make sure that the PCV is responding with the packets I want
+* Then to write code to parse packets received for rpm, throttle position, gear, speed, etc
+* Spent 7 hours in total on the code
