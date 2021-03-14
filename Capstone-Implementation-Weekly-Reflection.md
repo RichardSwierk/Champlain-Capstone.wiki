@@ -43,3 +43,8 @@
 * Then need to write a program to parse the packets received for the ID that is in the send packet to make sure that the PCV is responding with the packets I want
 * Then to write code to parse packets received for rpm, throttle position, gear, speed, etc
 * Spent 7 hours in total on the code
+
+## Week of 03/7/2021
+* Spent 20+ hours on writing the code
+* Tested the code and it did not work
+* Trying to find ways to fix the code and then will test again and hopefully it works this time
