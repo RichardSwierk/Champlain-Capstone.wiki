@@ -48,3 +48,10 @@
 * Spent 20+ hours on writing the code
 * Tested the code and it did not work
 * Trying to find ways to fix the code and then will test again and hopefully it works this time
+
+## Week of 03/15/2021
+* Total hours worked this week 8
+* Tested C and C+ packages for interfacing with HID devices and none of the ones I found worked
+* Looked at raw dumps from the PCV to try to figure out if there is something that I was missing
+* Edited my python code to send a packet then check the next 5 packets received from the PCV for a response packet
+* Before code was just sending the same packet to the PCV and now it sends a new one every time
