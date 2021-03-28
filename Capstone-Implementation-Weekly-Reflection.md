@@ -55,3 +55,9 @@
 * Looked at raw dumps from the PCV to try to figure out if there is something that I was missing
 * Edited my python code to send a packet then check the next 5 packets received from the PCV for a response packet
 * Before code was just sending the same packet to the PCV and now it sends a new one every time
+
+## Week of 3/22/2021
+* Total hours worked 5
+* looked at raw data dumps form the PCV and found that the PCV will send data with the bike off
+* Installed a on/off switch for the raspberry pi on the motorcycle
+* Wired the switch into motorcycle wiring harness
