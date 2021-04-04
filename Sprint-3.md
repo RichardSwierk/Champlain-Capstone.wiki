@@ -16,12 +16,10 @@ During this sprint I will try to get the program to the point where it will be r
 * Not able to get speed and gear values, because those are not stock values received by the PCV
 * Unable to communicate with my PCV, because my PCV is broken
 
-## [Sprint end recording](https://drive.google.com/file/d/1b-WibN-FaJl4lXEb1dtq1ahyUB3xR1rA/view?usp=sharing)
+## [Sprint end recording](https://drive.google.com/file/d/1WO_TO-DSKfQRe5euFjFzaraHYfHjyEIP/view?usp=sharing)
 
 ## Adjustments
 * Writing a PCV simulator in C
-
-
 
 ## Tasks
 * [Project](https://github.com/RichardSwierk/Champlain-Capstone/projects/10)
