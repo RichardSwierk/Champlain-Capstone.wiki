@@ -61,3 +61,10 @@
 * looked at raw data dumps form the PCV and found that the PCV will send data with the bike off
 * Installed a on/off switch for the raspberry pi on the motorcycle
 * Wired the switch into motorcycle wiring harness
+
+
+## Week of 3/28/2021
+* Tested my program out on the PCV and did not get any packets back from the PCV
+* Figure out that my PCV was not working and would not even connect to the software made for it
+* Started to write a simulated PCV in C that will be uploaded to a teensy arduino
+
