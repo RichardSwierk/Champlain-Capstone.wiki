@@ -68,3 +68,6 @@
 * Figure out that my PCV was not working and would not even connect to the software made for it
 * Started to write a simulated PCV in C that will be uploaded to a teensy arduino
 
+## Week of 3/5/2021
+* All of my time has been going into coding the simulated PCV
+* Found out that I will not be able to get the packet ID that is sent, so I will have to send back a specific ID if the packet is recieved
