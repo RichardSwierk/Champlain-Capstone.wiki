@@ -6,6 +6,12 @@ This project will be using a raspberry pi to get data from a fuel injected motor
 * RPM (revolutions per minute of the engine)
 * Throttle position (percentage the throttle is turned)
 
+### Challenges Faced
+* Main challenge was that the Power Commander V I was using to test my code died, so I had to write a simulated Power Commander V program
+
+### Out come
+The final outcome of this project is two main things. The first one is a set of programs that are used to communicate with a Power Commander V and get data from it. The second is a program for a Teensy Arduino LC that simulates a Power Commander V.
+
 ## [Abstract, Problem, and Purpose](Abstract,-Problem,-and-Purpose)
 
 ## [Background and History](Background-and-History)
