@@ -9,7 +9,7 @@ This project will be using a raspberry pi 3 to get data from a fuel injected mot
 
 ## [Background and History](Background-and-History)
 
-## [Dependencies]()
+## [Dependencies](https://github.com/RichardSwierk/Champlain-Capstone/wiki/Dependencies)
 
 ## [Capstone Implementation Weekly Reflection](https://github.com/RichardSwierk/Champlain-Capstone/wiki/Capstone-Implementation-Weekly-Reflection)                             
 
