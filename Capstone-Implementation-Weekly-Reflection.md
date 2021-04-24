@@ -77,3 +77,11 @@
 * Decided to use the module I am already using, but will just send a specific ID back instead of the same ID
 * Worked more on the simulation code
 * Will have simulation code done next week and the main code should also be done 
+
+## Week of 4/19/2021
+* Finished all code for the project
+* Added new code to log only response packets
+* Finished C code for the simulator
+* I could not get the exact packet ID that was sent in the C code, so I had to make it send a specific packet for the main code to look for
+* Could not get a random hex value to work by generating a random number then converting it to hex and then converting it to little endian, so I had to type out all 255 1 byte hex values into a list and get a random position in the list
+
