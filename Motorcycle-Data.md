@@ -4,9 +4,6 @@ This project will be using a raspberry pi 3 to get data from a fuel injected mot
 ### Dynojet Power Commander V data
 * RPM (revolutions per minute of the engine)
 * Throttle position (percentage the throttle is turned)
-* Current fuel map being used
-* Current Speed
-* Current Gear
 
 ## Abstract, Problem, and Purpose
 * [Link](Abstract,-Problem,-and-Purpose)
