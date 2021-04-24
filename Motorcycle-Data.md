@@ -5,14 +5,11 @@ This project will be using a raspberry pi 3 to get data from a fuel injected mot
 * RPM (revolutions per minute of the engine)
 * Throttle position (percentage the throttle is turned)
 
-## Abstract, Problem, and Purpose
-* [Link](Abstract,-Problem,-and-Purpose)
+## [Abstract, Problem, and Purpose](Abstract,-Problem,-and-Purpose)
 
-## Background and History
-* [Link](Background-and-History)
+## [Background and History](Background-and-History)
 
-## Capstone Implementation Weekly Reflection                              
-* [Link](https://github.com/RichardSwierk/Champlain-Capstone/wiki/Capstone-Implementation-Weekly-Reflection)
+## [Capstone Implementation Weekly Reflection](https://github.com/RichardSwierk/Champlain-Capstone/wiki/Capstone-Implementation-Weekly-Reflection)                             
 
 ## Design Projects
 
@@ -23,3 +20,5 @@ This project will be using a raspberry pi 3 to get data from a fuel injected mot
 
 * [Sprint 1](https://github.com/RichardSwierk/Champlain-Capstone/wiki/Sprint-1)
 * [Sprint 2](https://github.com/RichardSwierk/Champlain-Capstone/wiki/Sprint-2)
+* [Sprint 3](https://github.com/RichardSwierk/Champlain-Capstone/wiki/Sprint-3)
+* [Sprint 4](https://github.com/RichardSwierk/Champlain-Capstone/wiki/Sprint-4)
